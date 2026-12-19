@@ -1,0 +1,90 @@
+.section {
+  width: min(1440px, calc(100% - 48px));
+  margin: 32px auto 48px;
+  border: 1px solid #e8dfd0;
+  border-radius: 16px;
+  background: #f2faf3;
+  box-shadow: 0 4px 18px rgb(68 51 24 / 4%);
+}
+
+.benefitList {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.benefit {
+  display: flex;
+  min-height: 148px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px 24px;
+  color: #173323;
+  text-align: center;
+}
+
+.benefit + .benefit {
+  border-left: 1px solid #e8dfd0;
+}
+
+.benefit svg {
+  width: 30px;
+  height: 30px;
+  flex: 0 0 auto;
+  stroke: #c98b20;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.benefit span {
+  max-width: 28ch;
+  font-size: 1rem;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+@media (max-width: 700px) {
+  .section {
+    width: calc(100% - 32px);
+    margin: 24px auto 36px;
+  }
+
+  .benefit {
+    min-height: 126px;
+    gap: 9px;
+    padding: 16px 10px;
+  }
+
+  .benefit span {
+    font-size: 0.88rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .benefitList {
+    grid-template-columns: 1fr;
+  }
+
+  .benefit {
+    min-height: 94px;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 16px;
+    padding: 16px 22px;
+    text-align: left;
+  }
+
+  .benefit + .benefit {
+    border-top: 1px solid #e8dfd0;
+    border-left: 0;
+  }
+
+  .benefit span {
+    max-width: none;
+  }
+}

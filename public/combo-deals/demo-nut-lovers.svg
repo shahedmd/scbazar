@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff5df"/>
+      <stop offset="1" stop-color="#e7f4df"/>
+    </linearGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d89a48"/>
+      <stop offset="1" stop-color="#9b592d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="42" fill="url(#bg)"/>
+  <circle cx="970" cy="170" r="115" fill="#f3d9a8" opacity=".55"/>
+  <circle cx="1010" cy="615" r="175" fill="#d5e8cf"/>
+  <path d="M75 635c105-110 245-110 350 0" fill="none" stroke="#c7dcbf" stroke-width="24" stroke-linecap="round"/>
+  <g transform="translate(520 175)">
+    <rect x="30" y="0" width="270" height="70" rx="24" fill="#75502f"/>
+    <rect x="0" y="48" width="330" height="360" rx="65" fill="url(#jar)"/>
+    <rect x="30" y="178" width="270" height="125" rx="22" fill="#fff9ed"/>
+    <text x="165" y="225" text-anchor="middle" fill="#70441f" font-family="Arial,sans-serif" font-size="32" font-weight="700">NUT MIX</text>
+    <text x="165" y="267" text-anchor="middle" fill="#8c704e" font-family="Arial,sans-serif" font-size="22">ALMOND • CASHEW</text>
+  </g>
+  <g fill="#a96c35">
+    <ellipse cx="433" cy="350" rx="28" ry="48" transform="rotate(-35 433 350)"/>
+    <ellipse cx="405" cy="453" rx="24" ry="42" transform="rotate(28 405 453)"/>
+    <ellipse cx="875" cy="574" rx="27" ry="45" transform="rotate(-30 875 574)"/>
+  </g>
+  <g fill="#d7a45d">
+    <ellipse cx="463" cy="468" rx="26" ry="42" transform="rotate(40 463 468)"/>
+    <ellipse cx="879" cy="426" rx="25" ry="40" transform="rotate(22 879 426)"/>
+  </g>
+  <text x="82" y="145" fill="#384b34" font-family="Arial,sans-serif" font-size="54" font-weight="700">NUT LOVERS</text>
+  <text x="86" y="202" fill="#6c7d61" font-family="Arial,sans-serif" font-size="27">A crunchy pantry favourite</text>
+  <rect x="82" y="698" width="180" height="8" rx="4" fill="#7a9c67"/>
+</svg>

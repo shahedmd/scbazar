@@ -1,0 +1,336 @@
+.section {
+  width: min(1280px, calc(100% - 48px));
+  margin: 38px auto 42px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 18px;
+}
+
+.heading {
+  margin: 0;
+  color: #173323;
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.controls {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.headerActions {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 14px;
+}
+
+.viewAllLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #0b7832;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.viewAllLink:hover {
+  color: #f47721;
+}
+
+.viewAllLink:focus-visible {
+  border-radius: 4px;
+  outline: 3px solid #f47721;
+  outline-offset: 3px;
+}
+
+.controlButton {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid #e3e9e1;
+  border-radius: 50%;
+  background: #fff;
+  color: #17462a;
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    transform 150ms ease;
+}
+
+.controlButton:hover {
+  transform: translateY(-1px);
+  border-color: #0b7832;
+  background: #0b7832;
+  color: #fff;
+}
+
+.controlButton:focus-visible,
+.card:focus-visible,
+.track:focus-visible {
+  outline: 3px solid #f47721;
+  outline-offset: 3px;
+}
+
+.controlButton svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  padding: 3px 3px 12px;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  display: grid;
+  min-height: 215px;
+  flex: 0 0 clamp(142px, 14vw, 188px);
+  grid-template-rows: 1fr auto;
+  align-items: center;
+  border: 1px solid #edf0ea;
+  border-radius: 14px;
+  background: #f7f8f5;
+  padding: 13px 12px 12px;
+  color: #173323;
+  text-align: center;
+  text-decoration: none;
+  scroll-snap-align: start;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: #d7e5d7;
+  box-shadow: 0 8px 22px rgb(23 51 35 / 9%);
+}
+
+.imageFrame {
+  position: relative;
+  display: block;
+  width: min(132px, 100%);
+  aspect-ratio: 1;
+  align-self: center;
+  justify-self: center;
+  overflow: hidden;
+  border: 1px solid #e7ece5;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.categoryName {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 2px 0;
+  font-size: 0.94rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.skeletonHeading,
+.skeletonControl,
+.skeletonCard,
+.skeletonImage,
+.skeletonLabel {
+  background:
+    linear-gradient(100deg, transparent 20%, rgb(255 255 255 / 68%) 40%, transparent 60%),
+    #edf1e9;
+  background-size: 220% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+
+.skeletonHeading {
+  width: min(240px, 42vw);
+  height: 32px;
+  border-radius: 6px;
+}
+
+.skeletonControl {
+  width: 136px;
+  height: 40px;
+  border-radius: 999px;
+}
+
+.skeletonCard {
+  display: grid;
+  min-height: 215px;
+  flex: 0 0 clamp(142px, 14vw, 188px);
+  align-content: space-between;
+  border-radius: 14px;
+  padding: 13px 12px 15px;
+}
+
+.skeletonImage {
+  width: min(132px, 100%);
+  aspect-ratio: 1;
+  align-self: center;
+  justify-self: center;
+  border: 1px solid #e7ece5;
+  border-radius: 50%;
+  animation: none;
+  background: rgb(255 255 255 / 48%);
+}
+
+.skeletonLabel {
+  width: 72%;
+  height: 16px;
+  justify-self: center;
+  border-radius: 5px;
+  animation: none;
+  background: rgb(255 255 255 / 72%);
+}
+
+@keyframes shimmer {
+  to {
+    background-position-x: -220%;
+  }
+}
+
+@media (max-width: 700px) {
+  .section {
+    width: calc(100% - 32px);
+    margin-top: 30px;
+  }
+
+  .header {
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+
+  .controls {
+    gap: 6px;
+  }
+
+  .headerActions {
+    margin-left: auto;
+    gap: 9px;
+  }
+
+  .viewAllLink {
+    font-size: 0.82rem;
+  }
+
+  .controlButton {
+    width: 36px;
+    height: 36px;
+  }
+
+  .track {
+    gap: 12px;
+  }
+
+  .card,
+  .skeletonCard {
+    min-height: 190px;
+    flex-basis: clamp(138px, 41vw, 165px);
+    border-radius: 12px;
+  }
+
+  .imageFrame,
+  .skeletonImage {
+    width: min(112px, 100%);
+  }
+
+  .categoryName {
+    min-height: 40px;
+    font-size: 0.88rem;
+  }
+}
+
+@media (max-width: 390px) {
+  .section {
+    width: calc(100% - 24px);
+  }
+
+  .heading {
+    font-size: 1.25rem;
+  }
+
+  .controls {
+    gap: 4px;
+  }
+
+  .headerActions {
+    margin-left: auto;
+    gap: 6px;
+  }
+
+  .viewAllLink {
+    gap: 3px;
+    font-size: 0.76rem;
+  }
+
+  .controlButton {
+    width: 33px;
+    height: 33px;
+  }
+
+  .track {
+    gap: 10px;
+  }
+
+  .card,
+  .skeletonCard {
+    flex-basis: 42vw;
+    padding: 10px 9px;
+  }
+
+  .imageFrame,
+  .skeletonImage {
+    width: min(102px, 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    scroll-behavior: auto;
+  }
+
+  .controlButton,
+  .card,
+  .skeletonHeading,
+  .skeletonControl,
+  .skeletonCard {
+    animation: none;
+    scroll-behavior: auto;
+    transition: none;
+  }
+}

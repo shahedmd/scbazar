@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f0f5e5"/>
+      <stop offset="1" stop-color="#f7ead0"/>
+    </linearGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a7a04c"/>
+      <stop offset="1" stop-color="#59613b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="42" fill="url(#bg)"/>
+  <circle cx="1010" cy="160" r="130" fill="#e6d6a9" opacity=".8"/>
+  <circle cx="1000" cy="625" r="175" fill="#d9e7cc"/>
+  <g transform="translate(485 155)">
+    <rect x="60" y="0" width="198" height="60" rx="20" fill="#4d5435"/>
+    <rect x="28" y="44" width="262" height="392" rx="56" fill="url(#oil)" stroke="#485333" stroke-width="8"/>
+    <rect x="58" y="190" width="202" height="120" rx="20" fill="#f8f2d8"/>
+    <text x="159" y="235" text-anchor="middle" fill="#50563a" font-family="Arial,sans-serif" font-size="27" font-weight="700">KALOJIRA</text>
+    <text x="159" y="274" text-anchor="middle" fill="#777447" font-family="Arial,sans-serif" font-size="22">OIL</text>
+    <g fill="#d8bd73">
+      <ellipse cx="365" cy="180" rx="18" ry="34" transform="rotate(-34 365 180)"/>
+      <ellipse cx="405" cy="230" rx="17" ry="31" transform="rotate(27 405 230)"/>
+      <ellipse cx="367" cy="285" rx="17" ry="31" transform="rotate(-24 367 285)"/>
+    </g>
+    <g fill="#667a4e">
+      <ellipse cx="365" cy="350" rx="18" ry="35" transform="rotate(35 365 350)"/>
+      <ellipse cx="410" cy="400" rx="17" ry="31" transform="rotate(-30 410 400)"/>
+    </g>
+  </g>
+  <text x="82" y="145" fill="#3d5038" font-family="Arial,sans-serif" font-size="54" font-weight="700">PANTRY COMBO</text>
+  <text x="86" y="202" fill="#6e7c63" font-family="Arial,sans-serif" font-size="27">Kalojira oil with seeds</text>
+  <rect x="82" y="698" width="180" height="8" rx="4" fill="#758956"/>
+</svg>

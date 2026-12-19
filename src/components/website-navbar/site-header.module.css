@@ -1,0 +1,505 @@
+.header {
+  position: relative;
+  z-index: 20;
+  background: #fff;
+  color: #173323;
+}
+
+.headerInner {
+  width: min(1280px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.topRow {
+  border-bottom: 1px solid #edf1ed;
+}
+
+.topRow .headerInner {
+  display: grid;
+  min-height: 78px;
+  grid-template-columns: 176px minmax(220px, 1fr) auto;
+  align-items: center;
+  gap: clamp(20px, 3.5vw, 48px);
+}
+
+.brand {
+  display: inline-flex;
+  width: 164px;
+  align-items: center;
+  flex: 0 0 auto;
+}
+
+.brand:focus-visible,
+.iconLink:focus-visible,
+.signUpButton:focus-visible,
+.navLink:focus-visible,
+.saleLink:focus-visible,
+.categoryLink:focus-visible,
+.serviceLink:focus-visible,
+.menuButton:focus-visible,
+.closeButton:focus-visible,
+.drawerLink:focus-visible,
+.drawerSaleLink:focus-visible,
+.drawerCategoryLink:focus-visible,
+.drawerServiceLink:focus-visible {
+  outline: 3px solid #f59b45;
+  outline-offset: 3px;
+}
+
+.brandImage {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.searchBox {
+  position: relative;
+  width: min(100%, 560px);
+  justify-self: center;
+}
+
+.iconLink svg,
+.categoryLink svg,
+.serviceLink svg,
+.menuButton svg,
+.closeButton svg,
+.drawerCategoryLink svg,
+.drawerServiceLink svg {
+  width: 20px;
+  height: 20px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.iconLink {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  color: #344c39;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.iconLink:hover {
+  background: #f1f8ef;
+  color: #087a32;
+}
+
+.iconLink svg {
+  width: 19px;
+  height: 19px;
+}
+
+.signUpButton {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: #0b7832;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 650;
+  padding: 0 16px;
+  text-decoration: none;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.signUpButton:hover {
+  background: #075d27;
+  transform: translateY(-1px);
+}
+
+.desktopNavigation {
+  border-bottom: 1px solid #edf1ed;
+}
+
+.navigationInner {
+  display: flex;
+  min-height: 54px;
+  align-items: center;
+  gap: clamp(22px, 3vw, 44px);
+}
+
+.categoryLink,
+.navLink,
+.saleLink,
+.serviceLink {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 8px;
+  color: #314238;
+  font-size: 0.84rem;
+  font-weight: 550;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 160ms ease;
+}
+
+.categoryLink {
+  color: #173923;
+  font-weight: 650;
+}
+
+.categoryLink svg {
+  color: #0b7832;
+}
+
+.categoryLink:hover,
+.navLink:hover,
+.serviceLink:hover {
+  color: #087a32;
+}
+
+.primaryLinks,
+.serviceLinks {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.2vw, 32px);
+}
+
+.serviceLinks {
+  margin-left: auto;
+}
+
+.serviceLink {
+  gap: 7px;
+  font-size: 0.8rem;
+}
+
+.serviceLink svg {
+  width: 16px;
+  height: 16px;
+  color: #718071;
+}
+
+.serviceLink:hover svg {
+  color: #087a32;
+}
+
+.saleLink {
+  color: #a74708;
+  font-weight: 650;
+}
+
+.saleLink:hover {
+  color: #823504;
+}
+
+.menuButton {
+  display: none;
+}
+
+.mobileNavigation {
+  display: none;
+}
+
+.backdrop {
+  position: fixed;
+  z-index: 49;
+  inset: 0;
+  border: 0;
+  background: rgb(15 31 20 / 46%);
+  cursor: pointer;
+  animation: fade-in 160ms ease-out both;
+}
+
+.drawer {
+  position: fixed;
+  z-index: 50;
+  inset: 0 auto 0 0;
+  display: flex;
+  width: min(88vw, 368px);
+  flex-direction: column;
+  overflow-y: auto;
+  background: #fff;
+  box-shadow: 20px 0 60px rgb(13 35 18 / 15%);
+  padding: 20px 20px max(24px, env(safe-area-inset-bottom));
+  animation: slide-in 200ms ease-out both;
+}
+
+.drawerHeader {
+  display: flex;
+  min-height: 56px;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #edf1ed;
+  padding-bottom: 16px;
+}
+
+.drawerHeader .brand {
+  width: 152px;
+}
+
+.closeButton {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid #e5ece5;
+  border-radius: 10px;
+  background: #fff;
+  color: #344c39;
+  cursor: pointer;
+}
+
+.closeButton:hover {
+  background: #f1f8ef;
+  color: #087a32;
+}
+
+.drawerCategoryLink {
+  display: flex;
+  min-height: 50px;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  border-radius: 10px;
+  background: #f1f8ef;
+  color: #0b7832;
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 0 14px;
+  text-decoration: none;
+}
+
+.drawerLinks {
+  display: grid;
+  gap: 2px;
+  padding: 14px 0;
+}
+
+.drawerLink,
+.drawerSaleLink {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #f0f3f0;
+  color: #263a2d;
+  font-size: 0.96rem;
+  font-weight: 560;
+  text-decoration: none;
+}
+
+.drawerLink:hover {
+  color: #087a32;
+}
+
+.drawerSaleLink {
+  color: #a74708;
+  font-weight: 650;
+}
+
+.saleDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #f47721;
+}
+
+.drawerServices {
+  display: grid;
+  gap: 8px;
+  margin-top: auto;
+  border-top: 1px solid #edf1ed;
+  padding-top: 16px;
+}
+
+.drawerServiceLink {
+  display: flex;
+  min-height: 46px;
+  align-items: center;
+  gap: 12px;
+  border-radius: 9px;
+  color: #405447;
+  font-size: 0.9rem;
+  font-weight: 550;
+  padding: 0 10px;
+  text-decoration: none;
+}
+
+.drawerServiceLink:hover {
+  background: #f1f8ef;
+  color: #087a32;
+}
+
+.drawerServiceLink svg {
+  color: #718071;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(-12px);
+    opacity: 0.7;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 860px) {
+  .headerInner {
+    width: min(100% - 32px, 720px);
+  }
+
+  .topRow .headerInner {
+    grid-template-columns: 150px minmax(180px, 1fr) auto;
+    gap: 18px;
+  }
+
+  .brand {
+    width: 148px;
+  }
+
+  .navigationInner {
+    gap: 22px;
+  }
+
+  .primaryLinks,
+  .serviceLinks {
+    gap: 18px;
+  }
+
+  .categoryLink,
+  .navLink,
+  .saleLink,
+  .serviceLink {
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .headerInner {
+    width: calc(100% - 32px);
+  }
+
+  .topRow .headerInner {
+    display: flex;
+    flex-wrap: wrap;
+    min-height: 68px;
+    gap: 12px;
+    padding-top: 10px;
+  }
+
+  .menuButton {
+    display: grid;
+    order: 1;
+    width: 40px;
+    height: 40px;
+    flex: 0 0 auto;
+    place-items: center;
+    border: 1px solid #e5ece5;
+    border-radius: 9px;
+    background: #fff;
+    color: #23412c;
+    cursor: pointer;
+  }
+
+  .menuButton:hover {
+    background: #f1f8ef;
+    color: #087a32;
+  }
+
+  .menuButton svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .brand {
+    width: min(39vw, 150px);
+    margin-right: auto;
+    order: 1;
+  }
+
+  .searchBox {
+    width: 100%;
+    flex: 0 0 100%;
+    order: 2;
+    margin: 0 0 12px;
+  }
+
+  .actions {
+    gap: 2px;
+    order: 1;
+  }
+
+  .iconLink {
+    width: 38px;
+    height: 40px;
+  }
+
+  .signUpButton,
+  .desktopNavigation {
+    display: none;
+  }
+
+  .mobileNavigation {
+    display: block;
+  }
+}
+
+@media (max-width: 390px) {
+  .headerInner {
+    width: calc(100% - 24px);
+  }
+
+  .topRow .headerInner {
+    gap: 8px;
+  }
+
+  .menuButton {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brand {
+    width: min(37vw, 136px);
+  }
+
+  .iconLink {
+    width: 34px;
+  }
+
+  .searchBox {
+    width: calc(100% - 24px);
+  }
+
+  .drawer {
+    padding-inline: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .backdrop,
+  .drawer {
+    animation: none;
+  }
+
+  .searchBox input,
+  .iconLink,
+  .signUpButton,
+  .categoryLink,
+  .navLink,
+  .saleLink,
+  .serviceLink {
+    transition: none;
+  }
+}

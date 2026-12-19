@@ -1,0 +1,67 @@
+.fallbackSection {
+  width: min(1440px, calc(100% - 48px));
+  margin: 42px auto 54px;
+}
+
+.fallbackHeader {
+  width: min(300px, 55vw);
+  height: 42px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  background: #edf1e9;
+}
+
+.fallbackGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.fallbackCard {
+  display: grid;
+  min-width: 0;
+  gap: 12px;
+  border: 1px solid #e9eee7;
+  border-radius: 14px;
+  padding: 10px;
+  background: #f7faf6;
+}
+
+.fallbackImage {
+  aspect-ratio: 1.45 / 1;
+  border-radius: 9px;
+  background: #edf1e9;
+}
+
+.fallbackName,
+.fallbackItem,
+.fallbackPrice {
+  height: 15px;
+  border-radius: 5px;
+  background: #edf1e9;
+}
+
+.fallbackName {
+  width: 78%;
+}
+
+.fallbackItem {
+  width: 65%;
+}
+
+.fallbackPrice {
+  width: 48%;
+}
+
+@media (max-width: 1000px) {
+  .fallbackGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .fallbackSection {
+    width: calc(100% - 32px);
+    margin: 32px auto 40px;
+  }
+}

@@ -1,0 +1,252 @@
+.section {
+  width: min(1280px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.promotionGrid,
+.skeletonGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 2.08fr) minmax(0, 1fr);
+  gap: 20px;
+}
+
+.singlePromotionGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.singlePromotionGrid .sidePromotion {
+  width: min(100%, 430px);
+  justify-self: start;
+}
+
+.carousel,
+.sidePromotion,
+.skeletonSlide,
+.skeletonSide {
+  position: relative;
+  height: clamp(250px, 30vw, 370px);
+  overflow: hidden;
+  border-radius: 14px;
+  background: #f3f5ef;
+}
+
+.carousel {
+  isolation: isolate;
+}
+
+.slide,
+.slideLink {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.slide {
+  animation: slide-appear 220ms ease-out both;
+}
+
+.slideLink {
+  outline-offset: -4px;
+}
+
+.slideLink:focus-visible,
+.sidePromotion:focus-visible,
+.arrowButton:focus-visible,
+.indicator:focus-visible {
+  outline: 3px solid #f47721;
+  outline-offset: 3px;
+}
+
+.image {
+  object-fit: contain;
+}
+
+.arrowControls {
+  position: absolute;
+  z-index: 2;
+  inset: 50% 14px auto;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.arrowButton {
+  display: grid;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 75%);
+  background: rgb(255 255 255 / 92%);
+  color: #17462a;
+  box-shadow: 0 3px 14px rgb(18 40 22 / 16%);
+  cursor: pointer;
+  pointer-events: auto;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease,
+    transform 150ms ease;
+}
+
+.arrowButton {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+.arrowButton:hover,
+.arrowButton:hover {
+  background: #0b7832;
+  color: #fff;
+  transform: scale(1.04);
+}
+
+.slideIndicators {
+  position: absolute;
+  z-index: 2;
+  right: 68px;
+  bottom: 17px;
+  left: 50%;
+  display: flex;
+  width: max-content;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgb(255 255 255 / 55%);
+  border-radius: 999px;
+  background: rgb(18 36 23 / 38%);
+  padding: 7px 10px;
+  transform: translateX(-50%);
+}
+
+.indicator {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 72%);
+  cursor: pointer;
+  padding: 0;
+  transition:
+    width 150ms ease,
+    background-color 150ms ease;
+}
+
+.activeIndicator {
+  width: 22px;
+  background: #fff;
+}
+
+.sidePromotion {
+  display: block;
+}
+
+.skeletonSlide,
+.skeletonSide {
+  background:
+    linear-gradient(100deg, transparent 20%, rgb(255 255 255 / 62%) 40%, transparent 60%),
+    #edf1e9;
+  background-size: 220% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+
+@keyframes slide-appear {
+  from {
+    opacity: 0.65;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes shimmer {
+  to {
+    background-position-x: -220%;
+  }
+}
+
+@media (max-width: 700px) {
+  .section {
+    width: calc(100% - 32px);
+  }
+
+  .promotionGrid,
+  .singlePromotionGrid,
+  .skeletonGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .singlePromotionGrid .sidePromotion {
+    width: 100%;
+  }
+
+  .carousel,
+  .sidePromotion,
+  .skeletonSlide,
+  .skeletonSide {
+    height: auto;
+  }
+
+  .carousel,
+  .skeletonSlide {
+    aspect-ratio: 1.65 / 1;
+  }
+
+  .sidePromotion,
+  .skeletonSide {
+    aspect-ratio: 1.45 / 1;
+  }
+
+  .arrowControls {
+    right: 9px;
+    left: 9px;
+  }
+
+  .arrowButton {
+    width: 38px;
+    height: 38px;
+  }
+
+  .slideIndicators {
+    bottom: 12px;
+  }
+
+}
+
+@media (max-width: 390px) {
+  .section {
+    width: calc(100% - 24px);
+  }
+
+  .promotionGrid,
+  .singlePromotionGrid,
+  .skeletonGrid {
+    gap: 12px;
+  }
+
+  .carousel,
+  .sidePromotion,
+  .skeletonSlide,
+  .skeletonSide {
+    border-radius: 11px;
+  }
+
+  .arrowButton {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide,
+  .skeletonSlide,
+  .skeletonSide {
+    animation: none;
+  }
+
+  .arrowButton,
+  .indicator {
+    transition: none;
+  }
+}

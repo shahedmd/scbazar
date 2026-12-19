@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff5d5"/>
+      <stop offset="1" stop-color="#e9f2d9"/>
+    </linearGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f7cf35"/>
+      <stop offset="1" stop-color="#d99518"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="42" fill="url(#bg)"/>
+  <circle cx="1020" cy="160" r="125" fill="#f1dfa6" opacity=".8"/>
+  <circle cx="1000" cy="640" r="180" fill="#d6e5c4"/>
+  <g transform="translate(475 165)">
+    <path d="M110 10h120v60h28v330c0 35-25 60-60 60h-84c-35 0-60-25-60-60V70h56z" fill="url(#oil)" stroke="#b37c17" stroke-width="8"/>
+    <rect x="78" y="202" width="190" height="112" rx="20" fill="#fff8df"/>
+    <text x="173" y="245" text-anchor="middle" fill="#6c561c" font-family="Arial,sans-serif" font-size="26" font-weight="700">MUSTARD</text>
+    <text x="173" y="282" text-anchor="middle" fill="#8a7130" font-family="Arial,sans-serif" font-size="21">OIL</text>
+    <path d="M305 115h45v38h18v266c0 28-19 47-47 47h-32c-28 0-47-19-47-47V153h63z" fill="#e6ad23" stroke="#b37c17" stroke-width="7"/>
+    <path d="M-75 180h42v35h17v230c0 25-16 41-41 41h-28c-25 0-41-16-41-41V215h51z" fill="#f3c53a" stroke="#b37c17" stroke-width="7"/>
+  </g>
+  <g fill="#69864b">
+    <ellipse cx="361" cy="595" rx="17" ry="36" transform="rotate(-35 361 595)"/>
+    <ellipse cx="835" cy="590" rx="17" ry="36" transform="rotate(35 835 590)"/>
+  </g>
+  <text x="82" y="145" fill="#4c572b" font-family="Arial,sans-serif" font-size="54" font-weight="700">MUSTARD OIL</text>
+  <text x="86" y="202" fill="#77845e" font-family="Arial,sans-serif" font-size="27">Family-size value pack</text>
+  <rect x="82" y="698" width="180" height="8" rx="4" fill="#82975c"/>
+</svg>

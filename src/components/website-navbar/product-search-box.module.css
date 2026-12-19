@@ -1,0 +1,224 @@
+.root {
+  min-width: 0;
+}
+
+.form {
+  position: relative;
+  width: 100%;
+}
+
+.input {
+  width: 100%;
+  height: 44px;
+  border: 1px solid #dfe7df;
+  border-radius: 9px;
+  background: #fff;
+  color: #173323;
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0 48px 0 14px;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.input::placeholder {
+  color: #818b83;
+  opacity: 1;
+}
+
+.input:focus {
+  border-color: #16833c;
+  box-shadow: 0 0 0 3px rgb(22 131 60 / 12%);
+  outline: none;
+}
+
+.searchButton {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #526457;
+  cursor: pointer;
+}
+
+.searchButton:hover {
+  background: #f0f7ef;
+  color: #087a32;
+}
+
+.searchButton:focus-visible,
+.result:focus-visible,
+.pagination button:focus-visible {
+  outline: 3px solid #f59b45;
+  outline-offset: 2px;
+}
+
+.searchButton svg {
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+
+.dropdown {
+  position: absolute;
+  z-index: 60;
+  top: calc(100% + 8px);
+  right: 0;
+  left: 0;
+  overflow: hidden;
+  border: 1px solid #e1e9e1;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 16px 38px rgb(22 45 29 / 18%);
+}
+
+.message,
+.resultSummary {
+  margin: 0;
+  padding: 14px 16px;
+  color: #56645a;
+  font-size: 0.88rem;
+}
+
+.error {
+  color: #a52e24;
+}
+
+.resultSummary {
+  border-bottom: 1px solid #edf1ed;
+  color: #637168;
+  font-size: 0.8rem;
+  font-weight: 650;
+}
+
+.results {
+  max-height: min(58vh, 480px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px 8px;
+}
+
+.result {
+  display: grid;
+  width: 100%;
+  min-height: 60px;
+  grid-template-columns: 48px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #fff;
+  color: #263a2d;
+  cursor: pointer;
+  padding: 6px 8px;
+  text-align: left;
+}
+
+.result:hover,
+.activeResult {
+  background: #f1f8ef;
+}
+
+.imageFrame {
+  position: relative;
+  display: block;
+  width: 48px;
+  height: 48px;
+  overflow: hidden;
+  border: 1px solid #edf1ed;
+  border-radius: 7px;
+  background: #fff;
+}
+
+.imageFrame img {
+  object-fit: contain;
+  padding: 3px;
+}
+
+.productName {
+  overflow: hidden;
+  color: #263a2d;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.priceBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  white-space: nowrap;
+}
+
+.currentPrice {
+  color: #0b7832;
+  font-size: 0.86rem;
+  font-weight: 750;
+}
+
+.originalPrice {
+  color: #7d887f;
+  font-size: 0.74rem;
+  text-decoration: line-through;
+}
+
+.pagination {
+  display: flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid #edf1ed;
+  padding: 7px 12px;
+}
+
+.pagination button {
+  min-height: 34px;
+  border: 1px solid #dfe7df;
+  border-radius: 7px;
+  background: #fff;
+  color: #0b7832;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 650;
+  padding: 0 10px;
+}
+
+.pagination button:hover:not(:disabled) {
+  border-color: #0b7832;
+  background: #f1f8ef;
+}
+
+.pagination button:disabled {
+  color: #9aa39b;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  color: #66736a;
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .input {
+    height: 44px;
+    border-radius: 10px;
+    background: #fafcf9;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .input {
+    transition: none;
+  }
+}

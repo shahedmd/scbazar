@@ -1,0 +1,95 @@
+.card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 9px;
+  overflow: hidden;
+  border: 1px solid #e4ece3;
+  border-radius: 12px;
+  padding: 10px;
+  background: #fff;
+}
+
+.productLink {
+  display: grid;
+  gap: 9px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.imageFrame {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 1.35 / 1;
+  border-radius: 8px;
+  background: #f0f8f1;
+}
+
+.image {
+  object-fit: contain;
+  padding: 8px;
+}
+
+.name {
+  overflow: hidden;
+  color: #29343a;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.price {
+  color: #11894b;
+  font-size: 0.9rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.addButton,
+.wishlistButton {
+  min-height: 36px;
+  border: 1px solid #0b7832;
+  border-radius: 7px;
+  padding: 5px 7px;
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.addButton {
+  background: #0b7832;
+  color: #fff;
+}
+
+.wishlistButton {
+  background: #e9f5eb;
+  color: #0b7832;
+}
+
+.addButton:disabled,
+.wishlistButton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.addButton:focus-visible,
+.wishlistButton:focus-visible,
+.productLink:focus-visible {
+  outline: 3px solid #f47721;
+  outline-offset: 3px;
+}
+
+.feedback {
+  min-height: 1em;
+  color: #176433;
+  font-size: 0.72rem;
+}

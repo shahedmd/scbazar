@@ -1,0 +1,366 @@
+.footer {
+  position: relative;
+  overflow: hidden;
+  margin-top: auto;
+  background:
+    radial-gradient(ellipse at 87% 0%, rgb(244 119 33 / 12%), transparent 30%),
+    linear-gradient(125deg, #052f20 0%, #07482b 58%, #073a24 100%);
+  color: #f5faf5;
+}
+
+.footer::before {
+  position: absolute;
+  top: -150px;
+  right: -100px;
+  width: 360px;
+  height: 360px;
+  border: 1px solid rgb(255 255 255 / 5%);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 35px rgb(255 255 255 / 2%),
+    0 0 0 70px rgb(255 255 255 / 1.5%);
+  content: "";
+  pointer-events: none;
+}
+
+.footer::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #a5d866 0%, #f47721 52%, #a5d866 100%);
+  content: "";
+}
+
+.footerInner {
+  position: relative;
+  z-index: 1;
+  width: min(1200px, calc(100% - 48px));
+  margin-inline: auto;
+  padding: 54px 0 22px;
+}
+
+.footerMain {
+  display: grid;
+  grid-template-columns: minmax(190px, 0.9fr) minmax(410px, 1.9fr) minmax(220px, 1fr);
+  align-items: start;
+  gap: clamp(28px, 4vw, 60px);
+}
+
+.brandColumn {
+  max-width: 260px;
+}
+
+.logoPanel {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgb(255 255 255 / 45%);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+  padding: 7px 10px;
+}
+
+.logoPanel img {
+  display: block;
+  width: 174px;
+  height: auto;
+}
+
+.tagline {
+  max-width: 235px;
+  margin: 16px 0 0;
+  color: #e0eee2;
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+.brandNote {
+  margin: 13px 0 0;
+  color: #ffb365;
+  font-size: 0.71rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.linkGroups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 2.5vw, 36px);
+}
+
+.heading {
+  margin: 2px 0 16px;
+  color: #fff;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.linkList,
+.contactList {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footerLink,
+.contactLink {
+  color: #cfdfd2;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color 160ms ease, transform 160ms ease;
+}
+
+.footerLink:hover,
+.contactLink:hover {
+  color: #ffb365;
+}
+
+.footerLink:hover {
+  transform: translateX(2px);
+}
+
+.footerLink:focus-visible,
+.contactLink:focus-visible,
+.logoPanel:focus-visible {
+  border-radius: 3px;
+  outline: 3px solid #ffb365;
+  outline-offset: 3px;
+}
+
+.contactCard {
+  position: relative;
+  border: 1px solid rgb(255 255 255 / 14%);
+  border-radius: 14px;
+  background: rgb(255 255 255 / 6%);
+  box-shadow: 0 18px 40px rgb(0 0 0 / 10%);
+  padding: 20px 18px;
+  backdrop-filter: blur(8px);
+}
+
+.contactEyebrow,
+.paymentEyebrow {
+  display: block;
+  margin-bottom: 8px;
+  color: #ffb365;
+  font-size: 0.66rem;
+  font-weight: 750;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.contactCard .heading {
+  margin-bottom: 16px;
+  font-size: 1rem;
+}
+
+.contactList {
+  gap: 13px;
+}
+
+.contactLink {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  overflow-wrap: anywhere;
+}
+
+.contactLink svg {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: #f9a35a;
+}
+
+.paymentRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 34px;
+  border: 1px solid rgb(255 255 255 / 13%);
+  border-radius: 15px;
+  background: rgb(255 255 255 / 5%);
+  padding: 16px 20px;
+}
+
+.paymentIntro {
+  flex: 0 0 auto;
+}
+
+.paymentEyebrow {
+  margin-bottom: 4px;
+  color: #b7d5bb;
+  font-size: 0.62rem;
+}
+
+.paymentLabel {
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.paymentMethods {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+
+.paymentMethod {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #dce9dc;
+  border-radius: 9px;
+  background: #f5f8f0;
+  color: #173c26;
+  font-size: 0.78rem;
+  font-weight: 650;
+  padding: 0 13px;
+  white-space: nowrap;
+}
+
+.paymentMethod svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  color: #a74708;
+}
+
+.copyrightRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 22px;
+  border-top: 1px solid rgb(255 255 255 / 12%);
+  padding-top: 17px;
+}
+
+.copyrightRow p {
+  margin: 0;
+  color: #b9cfc0;
+  font-size: 0.73rem;
+}
+
+@media (max-width: 1000px) {
+  .footerMain {
+    grid-template-columns: minmax(190px, 0.8fr) minmax(390px, 1.7fr);
+    gap: 34px;
+  }
+
+  .contactCard {
+    grid-column: 1 / -1;
+    max-width: none;
+  }
+
+  .contactList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .footerInner {
+    width: calc(100% - 40px);
+    padding: 40px 0 20px;
+  }
+
+  .footerMain {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .brandColumn {
+    max-width: 340px;
+  }
+
+  .logoPanel img {
+    width: 166px;
+  }
+
+  .linkGroups {
+    gap: 18px;
+  }
+
+  .heading {
+    margin-bottom: 13px;
+    font-size: 0.88rem;
+  }
+
+  .linkGroups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 28px;
+  }
+
+  .footerLink,
+  .contactLink {
+    font-size: 0.79rem;
+  }
+
+  .contactCard {
+    grid-column: auto;
+  }
+
+  .contactList {
+    grid-template-columns: 1fr;
+  }
+
+  .paymentRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+    margin-top: 28px;
+    padding: 16px;
+  }
+
+  .paymentMethods {
+    justify-content: flex-start;
+  }
+
+  .paymentMethod {
+    min-height: 38px;
+    font-size: 0.73rem;
+    padding-inline: 10px;
+  }
+
+  .copyrightRow {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 18px;
+    padding-top: 15px;
+  }
+}
+
+@media (max-width: 360px) {
+  .footerInner {
+    width: calc(100% - 36px);
+  }
+
+  .linkGroups {
+    column-gap: 14px;
+  }
+
+  .paymentMethods {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footerLink,
+  .contactLink {
+    transition: none;
+  }
+}

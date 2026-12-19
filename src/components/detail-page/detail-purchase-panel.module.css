@@ -1,0 +1,189 @@
+.panel {
+  display: grid;
+  gap: 14px;
+}
+
+.quantity {
+  display: flex;
+  min-height: 60px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid #ecefec;
+  padding-top: 14px;
+  color: #132d45;
+  font-size: 0.98rem;
+}
+
+.quantityControl {
+  display: inline-flex;
+  min-width: 150px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border: 1px solid #d5dad7;
+  border-radius: 8px;
+  padding: 6px 9px;
+}
+
+.quantityControl button {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: #f3f5f4;
+  color: #173323;
+  font: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.quantityControl button:disabled {
+  color: #a4ada6;
+  cursor: not-allowed;
+}
+
+.quantityControl button:focus-visible,
+.addButton:focus-visible,
+.buyButton:focus-visible,
+.whatsappButton:focus-visible,
+.callButton:focus-visible,
+.wishlistButton:focus-visible {
+  outline: 3px solid #f47721;
+  outline-offset: 3px;
+}
+
+.quantityControl span {
+  min-width: 1.4em;
+  color: #132d45;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.addButton,
+.buyButton,
+.whatsappButton,
+.callButton {
+  display: flex;
+  min-height: 58px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: #fff;
+  font: inherit;
+  font-size: clamp(0.82rem, 1.2vw, 1rem);
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.addButton svg,
+.whatsappButton svg,
+.callButton svg {
+  width: 21px;
+  height: 21px;
+  flex: 0 0 auto;
+}
+
+.addButton {
+  background: #f47721;
+}
+
+.addButton:hover:not(:disabled) {
+  background: #df6414;
+}
+
+.buyButton {
+  background: #061f1d;
+}
+
+.buyButton:disabled {
+  opacity: 0.64;
+  cursor: not-allowed;
+}
+
+.whatsappButton {
+  background: #18a866;
+}
+
+.whatsappButton:hover {
+  background: #128b54;
+}
+
+.callButton {
+  background: #203d8a;
+}
+
+.callButton:hover {
+  background: #1a3170;
+}
+
+.wishlistButton {
+  justify-self: start;
+  min-width: 132px;
+  min-height: 42px;
+  border: 1px solid #dfe7dd;
+  border-radius: 8px;
+  padding: 8px 14px;
+  background: #fff;
+  color: #17462a;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.wishlistButton:hover:not(:disabled),
+.wishlisted {
+  border-color: #b6d5bd;
+  background: #e9f5eb;
+}
+
+.wishlistButton:disabled,
+.addButton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.feedback {
+  min-height: 1em;
+  margin: -7px 0 0;
+  color: #176433;
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.checkoutNote {
+  margin: -9px 0 0;
+  color: #77827a;
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
+
+@media (max-width: 520px) {
+  .actions {
+    gap: 8px;
+  }
+
+  .addButton,
+  .buyButton,
+  .whatsappButton,
+  .callButton {
+    min-height: 50px;
+    border-radius: 8px;
+    font-size: 0.76rem;
+  }
+}

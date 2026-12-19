@@ -1,0 +1,82 @@
+.actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px;
+  padding: 0 12px 12px;
+}
+
+.addButton,
+.wishlistButton {
+  min-height: 40px;
+  border: 1px solid #0b7832;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 0.83rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease,
+    border-color 150ms ease;
+}
+
+.addButton {
+  background: #0b7832;
+  color: #fff;
+}
+
+.addButton:hover:not(:disabled) {
+  border-color: #075b25;
+  background: #075b25;
+}
+
+.wishlistButton {
+  background: #fff;
+  color: #0b7832;
+}
+
+.wishlistButton:hover:not(:disabled),
+.wishlisted {
+  background: #e9f5eb;
+}
+
+.addButton:disabled,
+.wishlistButton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.addButton:focus-visible,
+.wishlistButton:focus-visible {
+  outline: 3px solid #f47721;
+  outline-offset: 3px;
+}
+
+.feedback {
+  grid-column: 1 / -1;
+  min-height: 1em;
+  color: #176433;
+  font-size: 0.75rem;
+  line-height: 1.3;
+}
+
+.detail {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+}
+
+.detail .addButton,
+.detail .wishlistButton {
+  min-height: 48px;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 430px) {
+  .actions:not(.detail) {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 0 9px 9px;
+  }
+}
